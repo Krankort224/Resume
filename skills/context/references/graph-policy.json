@@ -1,0 +1,19 @@
+{
+  "scope": "Resume project instructions, navigation, résumé Markdown and portfolio project cards. Word exports and visual assets remain direct sources outside graph extraction.",
+  "exclusions": [
+    "**/*.*",
+    "!/AGENTS.md",
+    "!/README.md",
+    "!/resume/*.md",
+    "!/portfolio/**/project.md",
+    "!/skills/context/SKILL.md",
+    "!/skills/context/references/repository.md",
+    "export/",
+    "**/assets/"
+  ],
+  "authority_sources": [
+    "AGENTS.md",
+    "README.md",
+    "resume/experience.md"
+  ]
+}
