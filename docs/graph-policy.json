@@ -1,0 +1,22 @@
+{
+  "scope": "Resume project instructions, navigation, r\u00e9sum\u00e9 Markdown and portfolio project cards. Word exports and visual assets remain direct sources outside graph extraction.",
+  "exclusions": [
+    "**/*.*",
+    "!/AGENTS.md",
+    "!/README.md",
+    "!/resume/*.md",
+    "!/portfolio/**/project.md",
+    "!/docs/repository.md",
+    "export/",
+    "**/assets/"
+  ],
+  "authority_sources": [
+    "AGENTS.md",
+    "README.md",
+    "resume/experience.md"
+  ],
+  "derived_paths": [
+    "docs/graphify",
+    "graphify-out"
+  ]
+}
