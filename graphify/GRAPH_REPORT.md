@@ -1,111 +1,113 @@
-# Graph Report - Resume  (2026-12-20)
+# Graph Report - Resume  (2026-12-29)
 
 ## Corpus Check
 - PLANNED-RANGE SEMANTIC: actual reader provenance and coverage are recorded for the explicit policy scope.
 
 ## Summary
-- 105 nodes · 117 edges · 14 communities
+- 120 nodes · 128 edges · 15 communities
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Subscription-agent token usage: unknown (host did not expose counters).
 
 ## Community Hubs (Navigation)
-- Опыт на этапах «Лахта Центра»
-- Профессиональный профиль и образование
-- Источники карьерной хронологии
-- Другие инженерные проекты
-- Профессиональные компетенции
-- Точка входа в проект
-- Инструменты инженерной работы
-- Реконструкция систем цеха 3D-печати
-- Проектирование и расчёты «Хрустального корабля»
+- Достижения по работодателям
+- Компетенции инженера ОВиК
+- ПТО на «Лахта Центре»
+- Профиль и источники резюме
+- ОВиК цеха 3D-печати
+- Вентиляция «Хрустального корабля»
+- ICE Towers, Headliner и Кингисепп
+- Контакты и готовые документы
+- Инженерные программы и автоматизация
+- Проверка источников Resume
+- Клиент и сервер PickyVPN
+- Обмен файлами в WorkflowPanel
 - Подготовка данных в HAP Wrapper
-- Управление обменом в WorkflowPanel
-- Навигация по материалам
-- Состояние подключения PickyVPN
-- Переход к проектированию ОВиК
+- Образование и переподготовка
+- От ПТО к руководству расчётами
 
 ## God Nodes (most connected - your core abstractions)
 1. `Опыт работы` - 5 edges
-2. `Образование` - 5 edges
-3. `Общие компетенции` - 5 edges
-4. `ООО «АТП ТЛП архитекторы и инженеры»` - 4 edges
-5. `ООО «Ланит-Интеграция»` - 4 edges
-6. `ООО «Электропроф»` - 4 edges
-7. `Навигация` - 4 edges
-8. `Resume` - 4 edges
-9. `Прочие объекты` - 4 edges
-10. `Инструменты` - 4 edges
+2. `Общие компетенции` - 5 edges
+3. `Навигация` - 4 edges
+4. `Resume` - 4 edges
+5. `Прочие объекты` - 4 edges
+6. `Инструменты` - 4 edges
+7. `ООО «АТП ТЛП архитекторы и инженеры»` - 3 edges
+8. `ООО «Газстройтех»` - 3 edges
+9. `ООО «Ланит-Интеграция»` - 3 edges
+10. `ООО «Электропроф»` - 3 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `Этапы 14 и 24, 06.2022–06.2023` --описан_в_портфолио--> `Инженер ПТО на этапах 14 и 24`  [EXTRACTED]
-  resume/experience.md → portfolio/lakhta-center/project.md
-- `Этап 4 ОВ2, 06.2023–09.2024` --описан_в_портфолио--> `Ведущий инженер ПТО на этапе 4 ОВ2`  [EXTRACTED]
-  resume/experience.md → portfolio/lakhta-center/project.md
+- No top-ranked surprising connection reported; this does not establish absence of cross-file relationships.
 
-## Communities (14 total, 0 thin omitted)
+## Communities (15 total, 0 thin omitted)
 
-### Community 0 - "Опыт на этапах «Лахта Центра»"
-Cohesion: 0.14
-Nodes (14): Исполнительная документация ОВ2 по 44 этажам, Инженер ПТО на этапах 14 и 24, Ведущий инженер ПТО на этапе 4 ОВ2, Ключевые задачи и решения, Лахта Центр, Роль, Этапы 14 и 24, 06.2022–06.2023, Этап 4 ОВ2, 06.2023–09.2024 (+6 more)
+### Community 0 - "Достижения по работодателям"
+Cohesion: 0.15
+Nodes (13): Достижения, Достижения, Достижения, Достижения, ООО «АТП ТЛП архитекторы и инженеры», ООО «Газстройтех», ООО «Ланит-Интеграция», ООО «Электропроф» (+5 more)
 
-### Community 1 - "Профессиональный профиль и образование"
-Cohesion: 0.17
-Nodes (9): Контакты, Магистратура по инженерным системам зданий и сооружений, Переподготовка по архитектурному проектированию, Образование, Санкт-Петербургский государственный архитектурно-строительный университет, Санкт-Петербургский политехнический университет Петра Великого, От ПТО к проектированию и руководству расчётами, Целевые позиции в проектировании и управлении (+1 more)
+### Community 1 - "Компетенции инженера ОВиК"
+Cohesion: 0.20
+Nodes (9): BIM-координация и автоматизация Revit, Английский B1 с акцентом на техническое чтение, Проектирование ОВиК, расчёты и постановка задач CFD, Руководство инженерами и согласование решений, Инженерные, Информационное моделирование, Общие компетенции, Управление и взаимодействие (+1 more)
 
-### Community 2 - "Источники карьерной хронологии"
-Cohesion: 0.24
-Nodes (7): Иллюстрации и Word проверяются отдельно, Сверка должностей по этапам «Лахта Центра», Контекст Resume, Достижения, ООО «Газстройтех», Опыт работы, Полученные и развитые компетенции
+### Community 2 - "ПТО на «Лахта Центре»"
+Cohesion: 0.22
+Nodes (8): Согласование изменений по условиям монтажа, Сдача исполнительной документации ОВ2 для 44 этажей, Роли ПТО на этапах 14, 24 и 4, Единая BIM-среда и автоматизация выпуска листов в Revit, Согласование объёмов по модели и электронной ведомости, Ключевые задачи и решения, Лахта Центр, Роль
 
-### Community 3 - "Другие инженерные проекты"
+### Community 3 - "Профиль и источники резюме"
+Cohesion: 0.22
+Nodes (7): Сопоставление работодателей и этапов «Лахта Центра», Отдельная проверка иллюстраций и Word-экспортов, Проверка реализации в репозитории разработки, Контекст Resume, Путь от ПТО к руководству расчётами ОВиК, Целевые позиции главного специалиста ОВиК, руководителя группы и ГИП, Аннотация
+
+### Community 4 - "ОВиК цеха 3D-печати"
 Cohesion: 0.25
-Nodes (7): Моделирование сетей ВК трёх корпусов, Теплопритоки и подготовка исходных данных HAP, Headliner, ICE Towers, Четыре комплекта рабочей документации, Жилой комплекс, г. Кингисепп, Прочие объекты
+Nodes (7): Аварийный воздухообмен и блокировка подачи аргона по алгоритму с датчиками O₂, Сохранение вентиляционного оборудования и трасс, Расходы на дымоудаление и подпор, VRF около 110 кВт и резервирование охлаждения ИБП, Ключевые задачи и решения, Роль, Цех промышленной 3D-печати
 
-### Community 4 - "Профессиональные компетенции"
+### Community 5 - "Вентиляция «Хрустального корабля»"
 Cohesion: 0.25
-Nodes (7): Руководство расчётами и координация участников, Проектирование и расчёты систем ОВиК, Инженерные, Информационное моделирование, Общие компетенции, Управление и взаимодействие, Языки
+Nodes (7): Руководство аэродинамическими расчётами B1 для порядка 246 систем, Подземная часть B2, 92 системы ОВ и ПДВ, CFD-проверка обдува фасадов B1 на отсутствие конденсации, Общие тракты до 16 систем, Ключевые задачи и решения, Роль, Хрустальный корабль
 
-### Community 5 - "Точка входа в проект"
+### Community 6 - "ICE Towers, Headliner и Кингисепп"
+Cohesion: 0.25
+Nodes (7): Headliner, Четыре комплекта РД для Headliner, ICE Towers и расчёт теплопритоков в HAP, ICE Towers, Сети ВК в Кингисеппе на уровне LOD 350, Жилой комплекс, г. Кингисепп, Прочие объекты
+
+### Community 7 - "Контакты и готовые документы"
+Cohesion: 0.25
+Nodes (7): Санкт-Петербург и возможность переезда, Версии резюме и портфолио в Word, Готовые документы, Контакты, Навигация, Портфолио, Резюме
+
+### Community 8 - "Инженерные программы и автоматизация"
+Cohesion: 0.25
+Nodes (7): BIM / CAD, Инструменты BIM и CAD, MagiCAD, КВМ-Дым и HAP 4.90, Excel, собственные утилиты и ИИ для обработки данных, Данные и автоматизация, Инженерные расчёты, Инструменты
+
+### Community 9 - "Проверка источников Resume"
 Cohesion: 0.29
-Nodes (6): Project context, Маршрут через карту проекта, Project sources, Resume, Shared Skills, Проверка оформления по готовому документу
+Nodes (6): Проверка актуальности графа Resume, Project context, Project sources, Resume, Shared Skills, Сверка русскоязычного оригинала с Word
 
-### Community 6 - "Инструменты инженерной работы"
+### Community 10 - "Клиент и сервер PickyVPN"
 Cohesion: 0.29
-Nodes (6): BIM / CAD, MagiCAD, КВМ-Дым и HAP для расчётов, Таблицы и средства обработки инженерных данных, Данные и автоматизация, Инженерные расчёты, Инструменты
+Nodes (6): Проверка соединения через защищённый DNS и HTTPS, PickyVPN, Разделение GUI и привилегированного контроллера, Клиент sing-box и сервер Xray-core, Архитектура и технологии, Реализовано
 
-### Community 7 - "Реконструкция систем цеха 3D-печати"
+### Community 11 - "Обмен файлами в WorkflowPanel"
+Cohesion: 0.29
+Nodes (6): Профили обмена между Git, deploy и GitHub, Ограничения автоматических Git-операций и планирование импорта, Режимы exact, structural и flat, WorkflowPanel, Архитектура и технологии, Реализовано
+
+### Community 12 - "Подготовка данных в HAP Wrapper"
 Cohesion: 0.33
-Nodes (5): Аварийная вентиляция помещений с аргоном, Сохранение существующего вентиляционного оборудования, Ключевые задачи и решения, Роль, Цех промышленной 3D-печати
+Nodes (5): Выгрузка gbXML и назначение типов стен, Разделение запуска и экспорта x64 и управления HAP x86, HAP Wrapper, Архитектура и технологии, Реализовано
 
-### Community 8 - "Проектирование и расчёты «Хрустального корабля»"
+### Community 13 - "Образование и переподготовка"
 Cohesion: 0.33
-Nodes (5): Руководство аэродинамическими расчётами B1, Проектирование ОВ и ПДВ подземной части B2, Ключевые задачи и решения, Роль, Хрустальный корабль
+Nodes (5): Переподготовка по архитектурному проектированию с 2025 года, Газотурбинные установки и инженерные системы зданий, Образование, Санкт-Петербургский государственный архитектурно-строительный университет, Санкт-Петербургский политехнический университет Петра Великого
 
-### Community 9 - "Подготовка данных в HAP Wrapper"
+### Community 14 - "От ПТО к руководству расчётами"
 Cohesion: 0.33
-Nodes (5): Преобразование таблиц Excel в gbXML, HAP Wrapper, Разделение компонентов x64 и x86, Архитектура и технологии, Реализовано
-
-### Community 10 - "Управление обменом в WorkflowPanel"
-Cohesion: 0.33
-Nodes (5): Планирование изменений перед импортом, Профили и четыре направления обмена, WorkflowPanel, Архитектура и технологии, Реализовано
-
-### Community 11 - "Навигация по материалам"
-Cohesion: 0.33
-Nodes (6): Инженерные проекты и собственные разработки, Разделы текста резюме, Готовые документы, Навигация, Портфолио, Резюме
-
-### Community 12 - "Состояние подключения PickyVPN"
-Cohesion: 0.40
-Nodes (4): Проверка соединения через DNS и HTTPS, PickyVPN, Архитектура и технологии, Реализовано
-
-### Community 13 - "Переход к проектированию ОВиК"
-Cohesion: 0.50
-Nodes (4): Переход к проектированию ОВиК с 09.2024, Достижения, ООО «АТП ТЛП архитекторы и инженеры», Полученные и развитые компетенции
+Nodes (5): АТП ТЛП с сентября 2024 года и рост до ведущего инженера, Проектирование вентиляции и защита расчётов перед экспертизой, Электропроф, инженер ПТО на этапах 14 и 24, Газстройтех, сдача ВОЛС в Сургуте и участие в строительстве аэропорта Левашово, Ланит-Интеграция, ведущий инженер ПТО на этапе 4
 
 ## Knowledge Gaps
-- **47 isolated node(s):** `Достижения`, `Достижения`, `Достижения`, `Достижения`, `Полученные и развитые компетенции` (+42 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 47 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **88 isolated node(s):** `Достижения`, `Достижения`, `Достижения`, `Достижения`, `Полученные и развитые компетенции` (+83 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 88 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 ## Semantic scope, evidence and interpretation
 
-Input identity: `38903c9fbda079355dc3d427bf4b3c0053c131560ca5dec2bf16b00774ac8d9a`. Unknown usage is not zero. Scores are annotations, not calibrated probabilities. Omitted/unsupported input inventory is the D-staging observation; this phase rechecks the complete selected source inventory and explicit semantic scope. Text without a native extractor and native intentional skips remain distinguished from semantic reading. Current policy, historical proposals, observations and unresolved claims retain their source roles.
+Input identity: `c8922c9cc037b77f5114a011f974be4db4cbf151beab4efa1fc844e8d73377cb`. Unknown usage is not zero. Scores are annotations, not calibrated probabilities. Omitted/unsupported input inventory is the D-staging observation; this phase rechecks the complete selected source inventory and explicit semantic scope. Text without a native extractor and native intentional skips remain distinguished from semantic reading. Current policy, historical proposals, observations and unresolved claims retain their source roles.
 
 ```json
 {
@@ -130,16 +132,12 @@ Input identity: `38903c9fbda079355dc3d427bf4b3c0053c131560ca5dec2bf16b00774ac8d9
     "scope": "Resume project instructions, navigation, résumé Markdown and portfolio project cards. Word exports and visual assets remain direct sources outside graph extraction.",
     "sources": {
       "AGENTS.md": {
-        "sha256": "d9deb40cbf90cc66881e6387ef25811c5506f6a51e751bd9b0da20621275e6c6",
+        "sha256": "87fa95e60c5b8b2d145fb2c1f9e585157d20cd4acae65144c67098bd49a3221b",
         "line_count": 15
       },
       "README.md": {
         "sha256": "4e30e69eb1401f88e73085f45c5562a180064a188cebf5ca2fea8ccf7379d1d7",
         "line_count": 36
-      },
-      "docs/repository.md": {
-        "sha256": "36767a30766d177ad9fc70a0ce80a85657a1da4fd9ec4dddc15acd3bca07a869",
-        "line_count": 18
       },
       "portfolio/3d-printing-shop/project.md": {
         "sha256": "f206d01f37c6e8ffb746caa6b205baeb336882706c249c17858b71b985a11814",
@@ -169,6 +167,10 @@ Input identity: `38903c9fbda079355dc3d427bf4b3c0053c131560ca5dec2bf16b00774ac8d9
         "sha256": "75262fc2d0cab22815427c47caf0db27e1a46819de2879b0abcfd8a759527fb6",
         "line_count": 18
       },
+      "repository.md": {
+        "sha256": "cdf3e90ad067a342057b2d85456784ea1754e4ae9e5cc882fefd89f73fa9f2a7",
+        "line_count": 18
+      },
       "resume/competencies.md": {
         "sha256": "7b87f65660f64d9b8730895e05fa448d72b2d7d5bcb40e0c2eefb23fd961fcaa",
         "line_count": 33
@@ -191,268 +193,268 @@ Input identity: `38903c9fbda079355dc3d427bf4b3c0053c131560ca5dec2bf16b00774ac8d9
       }
     },
     "coverage": {
-      "sd9deb40ca54ff1": [
+      "s0": [
         {
           "source_file": "AGENTS.md",
           "start": 1,
           "end": 15,
-          "sha256": "d9deb40cbf90cc66881e6387ef25811c5506f6a51e751bd9b0da20621275e6c6",
-          "summary": "Точка входа связывает общую методику с картой, политикой и графом этого проекта.",
+          "sha256": "87fa95e60c5b8b2d145fb2c1f9e585157d20cd4acae65144c67098bd49a3221b",
+          "summary": "Установлен порядок проверки источников резюме, карточек проектов и готовых документов.",
           "outcome": "findings",
-          "reason": "У текста резюме, карточек проектов и готовых документов разные источники проверки."
+          "reason": "The cited passage directly establishes Проверка актуальности графа Resume, Сверка русскоязычного оригинала с Word."
         }
       ],
-      "s4e30e69eb33563": [
+      "s1": [
         {
           "source_file": "README.md",
           "start": 1,
           "end": 36,
           "sha256": "4e30e69eb1401f88e73085f45c5562a180064a188cebf5ca2fea8ccf7379d1d7",
-          "summary": "Главная страница разделяет навигацию по резюме, описаниям проектов и готовым документам.",
+          "summary": "Контакты и навигация по профессиональному профилю, проектам и готовым файлам.",
           "outcome": "findings",
-          "reason": "Ссылка на опыт работы ведёт к хронологии, а на портфолио — к сведениям об объектах."
+          "reason": "The cited passage directly establishes Санкт-Петербург и возможность переезда, Версии резюме и портфолио в Word."
         }
       ],
-      "s36767a30a51864": [
-        {
-          "source_file": "docs/repository.md",
-          "start": 1,
-          "end": 18,
-          "sha256": "36767a30766d177ad9fc70a0ce80a85657a1da4fd9ec4dddc15acd3bca07a869",
-          "summary": "Карта различает периоды по работодателям и этапы конкретного проекта.",
-          "outcome": "findings",
-          "reason": "Для Лахта Центра хронологию следует проверить в опыте работы, а роль и техническое решение в карточке объекта."
-        }
-      ],
-      "sf206d01fa94780": [
+      "s2": [
         {
           "source_file": "portfolio/3d-printing-shop/project.md",
           "start": 1,
           "end": 17,
           "sha256": "f206d01f37c6e8ffb746caa6b205baeb336882706c249c17858b71b985a11814",
-          "summary": "Проект реконструкции цеха объединяет адаптацию систем и разработку новых решений ОВиК.",
+          "summary": "Реконструкция ОВиК цеха 3D-печати включала повторное использование вентиляции, защиту при обращении аргона, ПДВ и охлаждение.",
           "outcome": "findings",
-          "reason": "Карточка отделяет сохранённое оборудование от проектирования аварийной вентиляции."
+          "reason": "The cited passage directly establishes Сохранение вентиляционного оборудования и трасс, Аварийный воздухообмен и блокировка подачи аргона по алгоритму с датчиками O₂, Расходы на дымоудаление и подпор, VRF около 110 кВт и резервирование охлаждения ИБП."
         }
       ],
-      "sb9cb829e4b6f8a": [
+      "s3": [
         {
           "source_file": "portfolio/crystal-ship/project.md",
           "start": 1,
           "end": 20,
           "sha256": "b9cb829e6d7f2e4e1248957181bfc5fb25e4031d0c1de0868cb61f105efce8e2",
-          "summary": "Карточка разделяет проектирование подземной части B2 и руководство расчётами B1.",
+          "summary": "На «Хрустальном корабле» разделены самостоятельная работа в B2, руководство расчётами B1 и проектирование обдува фасадов.",
           "outcome": "findings",
-          "reason": "Объёмы и роли в двух корпусах описаны по отдельности."
+          "reason": "The cited passage directly establishes Подземная часть B2, 92 системы ОВ и ПДВ, Общие тракты до 16 систем, Руководство аэродинамическими расчётами B1 для порядка 246 систем, CFD-проверка обдува фасадов B1 на отсутствие конденсации."
         }
       ],
-      "s9e7bf58dbc96aa": [
+      "s4": [
         {
           "source_file": "portfolio/developments/hap-wrapper/project.md",
           "start": 1,
           "end": 17,
           "sha256": "9e7bf58dd3db842d487af345851b68c10fea396f46f0ce06249863f4399cfef5",
-          "summary": "HAP Wrapper готовит расчётные данные из таблиц и управляет частью операций в HAP.",
+          "summary": "HAP Wrapper готовит данные из Excel и автоматизирует операции в интерфейсе Carrier HAP.",
           "outcome": "findings",
-          "reason": "Преобразование файлов и управление интерфейсом выполняются разными компонентами."
+          "reason": "The cited passage directly establishes Выгрузка gbXML и назначение типов стен, Разделение запуска и экспорта x64 и управления HAP x86."
         }
       ],
-      "s28098d6a0ceb89": [
+      "s5": [
         {
           "source_file": "portfolio/developments/pickyvpn/project.md",
           "start": 1,
           "end": 23,
           "sha256": "28098d6abb70794c87f6dc2ffdf62b3c6b59ae54641b95004dd29a8bdf6b0caa",
-          "summary": "В карточке PickyVPN описаны клиенты для двух платформ и жизненный цикл соединения.",
+          "summary": "Карточка PickyVPN описывает клиенты Windows и Android, серверный транспорт, контроль доступности соединения и разделение полномочий.",
           "outcome": "findings",
-          "reason": "Портфолио фиксирует способ проверки работоспособности соединения."
+          "reason": "The cited passage directly establishes Клиент sing-box и сервер Xray-core, Проверка соединения через защищённый DNS и HTTPS, Разделение GUI и привилегированного контроллера."
         }
       ],
-      "s62505505045942": [
+      "s6": [
         {
           "source_file": "portfolio/developments/workflowpanel/project.md",
           "start": 1,
           "end": 22,
           "sha256": "625055050642cd6c827e6bf4805b5c833a207804a42d25711690c2279fa09fa8",
-          "summary": "WorkflowPanel управляет обменом файлов между рабочей копией, каталогом развёртывания и GitHub.",
+          "summary": "WorkflowPanel управляет переносом файлов по профилям и планирует импорт из deploy.",
           "outcome": "findings",
-          "reason": "Перед импортом из каталога развёртывания предусмотрен просмотр изменений."
+          "reason": "The cited passage directly establishes Профили обмена между Git, deploy и GitHub, Ограничения автоматических Git-операций и планирование импорта, Режимы exact, structural и flat."
         }
       ],
-      "s4e1a50b80565d2": [
+      "s7": [
         {
           "source_file": "portfolio/lakhta-center/project.md",
           "start": 1,
           "end": 20,
           "sha256": "4e1a50b89e12ef0fadc5972841b3e78a5d663693f85bd73b9ff39f67c46d3e4a",
-          "summary": "Карточка объекта различает роли инженера ПТО на этапах 14 и 24 и ведущего инженера ПТО на этапе 4 раздела ОВ2.",
+          "summary": "Для «Лахта Центра» описаны этапы работы ПТО, единая модель, выпуск исполнительной документации и согласование монтажных решений.",
           "outcome": "findings",
-          "reason": "Состав работ по этапам дополняет хронологию резюме."
+          "reason": "The cited passage directly establishes Роли ПТО на этапах 14, 24 и 4, Сдача исполнительной документации ОВ2 для 44 этажей, Единая BIM-среда и автоматизация выпуска листов в Revit, Согласование объёмов по модели и электронной ведомости, Согласование изменений по условиям монтажа."
         }
       ],
-      "s75262fc256bfef": [
+      "s8": [
         {
           "source_file": "portfolio/other-projects/project.md",
           "start": 1,
           "end": 18,
           "sha256": "75262fc2d0cab22815427c47caf0db27e1a46819de2879b0abcfd8a759527fb6",
-          "summary": "Три объекта иллюстрируют разные задачи от расчёта теплопритоков до выпуска документации и моделирования.",
+          "summary": "Сводка трёх объектов различает расчёты, рабочую документацию и координацию BIM-моделей.",
           "outcome": "findings",
-          "reason": "Каждое решение относится к указанному объекту."
+          "reason": "The cited passage directly establishes ICE Towers и расчёт теплопритоков в HAP, Четыре комплекта РД для Headliner, Сети ВК в Кингисеппе на уровне LOD 350."
         }
       ],
-      "s7b87f6567a5628": [
+      "s9": [
+        {
+          "source_file": "repository.md",
+          "start": 1,
+          "end": 18,
+          "sha256": "cdf3e90ad067a342057b2d85456784ea1754e4ae9e5cc882fefd89f73fa9f2a7",
+          "summary": "Карта связывает профессиональную хронологию с подробностями по этапам и уточняет пределы текстового графа.",
+          "outcome": "findings",
+          "reason": "The cited passage directly establishes Проверка реализации в репозитории разработки, Сопоставление работодателей и этапов «Лахта Центра», Отдельная проверка иллюстраций и Word-экспортов."
+        }
+      ],
+      "s10": [
         {
           "source_file": "resume/competencies.md",
           "start": 1,
           "end": 33,
           "sha256": "7b87f65660f64d9b8730895e05fa448d72b2d7d5bcb40e0c2eefb23fd961fcaa",
-          "summary": "Компетенции охватывают проектирование ОВиК, информационное моделирование, управление и языки.",
+          "summary": "Перечислены инженерные, цифровые, управленческие и языковые компетенции.",
           "outcome": "findings",
-          "reason": "Инженерные и организационные навыки перечислены раздельно."
+          "reason": "The cited passage directly establishes Проектирование ОВиК, расчёты и постановка задач CFD, BIM-координация и автоматизация Revit, Руководство инженерами и согласование решений, Английский B1 с акцентом на техническое чтение."
         }
       ],
-      "scef4dadbe3c45e": [
+      "s11": [
         {
           "source_file": "resume/education.md",
           "start": 1,
           "end": 14,
           "sha256": "cef4dadb356ebd18ecd32dceba43fe58017bf39ca5f903ccbfafd021251278b7",
-          "summary": "Резюме разделяет полученное образование и программу переподготовки.",
+          "summary": "Указаны два уровня образования в Политехе и продолжающаяся профессиональная переподготовка в СПбГАСУ.",
           "outcome": "findings",
-          "reason": "Запись о переподготовке обозначена как продолжающаяся на момент составления."
+          "reason": "The cited passage directly establishes Газотурбинные установки и инженерные системы зданий, Переподготовка по архитектурному проектированию с 2025 года."
         }
       ],
-      "s77f55c89a190c4": [
+      "s12": [
         {
           "source_file": "resume/experience.md",
           "start": 1,
           "end": 94,
           "sha256": "77f55c897907e1392d82c774f1d917057e1ec808a9527812217e2ea972acf051",
-          "summary": "Периоды и должности привязаны к работодателям. Два места работы относятся к разным этапам «Лахта Центра».",
+          "summary": "Хронология четырёх работодателей раскрывает переход от сдачи объектов и внедрения Revit в ПТО к руководству расчётами ОВиК.",
           "outcome": "findings",
-          "reason": "Дата начала работы отделяет более ранние этапы 14 и 24 от последующей работы на этапе 4 ОВ2."
+          "reason": "The cited passage directly establishes АТП ТЛП с сентября 2024 года и рост до ведущего инженера, Проектирование вентиляции и защита расчётов перед экспертизой, Ланит-Интеграция, ведущий инженер ПТО на этапе 4, Электропроф, инженер ПТО на этапах 14 и 24, Газстройтех, сдача ВОЛС в Сургуте и участие в строительстве аэропорта Левашово."
         }
       ],
-      "s34dbbfa6aaea75": [
+      "s13": [
         {
           "source_file": "resume/summary.md",
           "start": 1,
           "end": 9,
           "sha256": "34dbbfa643374a410316196e2c26b0989af642ec733fabbd123b5171089e08a3",
-          "summary": "Аннотация связывает работу в ПТО с проектированием ОВиК и руководством расчётами.",
+          "summary": "Аннотация разграничивает профессиональный путь инженера и желаемые должности.",
           "outcome": "findings",
-          "reason": "Целевые должности сформулированы отдельно от достигнутой позиции."
+          "reason": "The cited passage directly establishes Путь от ПТО к руководству расчётами ОВиК, Целевые позиции главного специалиста ОВиК, руководителя группы и ГИП."
         }
       ],
-      "s7954dbffa43f50": [
+      "s14": [
         {
           "source_file": "resume/tools.md",
           "start": 1,
           "end": 22,
           "sha256": "7954dbff729f86acb8e2a265d8828ab58126d620cdd88dc188559c0ced7f9cf2",
-          "summary": "Перечень инструментов разделяет моделирование, инженерные расчёты и автоматизацию.",
+          "summary": "Программы распределены по моделированию, расчётам и работе с данными.",
           "outcome": "findings",
-          "reason": "Разные списки позволяют точнее установить назначение программ."
+          "reason": "The cited passage directly establishes Инструменты BIM и CAD, MagiCAD, КВМ-Дым и HAP 4.90, Excel, собственные утилиты и ИИ для обработки данных."
         }
       ]
     },
     "readers": {
-      "sd9deb40ca54ff1": {
-        "surface": "Codex /root/graph",
-        "model": "GPT-6",
+      "s0": {
+        "surface": "Codex",
+        "model": null,
         "usage": null
       },
-      "s4e30e69eb33563": {
-        "surface": "Codex /root/graph",
-        "model": "GPT-6",
+      "s1": {
+        "surface": "Codex",
+        "model": null,
         "usage": null
       },
-      "s36767a30a51864": {
-        "surface": "Codex /root/graph",
-        "model": "GPT-6",
+      "s2": {
+        "surface": "Codex",
+        "model": null,
         "usage": null
       },
-      "sf206d01fa94780": {
-        "surface": "Codex /root/graph",
-        "model": "GPT-6",
+      "s3": {
+        "surface": "Codex",
+        "model": null,
         "usage": null
       },
-      "sb9cb829e4b6f8a": {
-        "surface": "Codex /root/graph",
-        "model": "GPT-6",
+      "s4": {
+        "surface": "Codex",
+        "model": null,
         "usage": null
       },
-      "s9e7bf58dbc96aa": {
-        "surface": "Codex /root/graph",
-        "model": "GPT-6",
+      "s5": {
+        "surface": "Codex",
+        "model": null,
         "usage": null
       },
-      "s28098d6a0ceb89": {
-        "surface": "Codex /root/graph",
-        "model": "GPT-6",
+      "s6": {
+        "surface": "Codex",
+        "model": null,
         "usage": null
       },
-      "s62505505045942": {
-        "surface": "Codex /root/graph",
-        "model": "GPT-6",
+      "s7": {
+        "surface": "Codex",
+        "model": null,
         "usage": null
       },
-      "s4e1a50b80565d2": {
-        "surface": "Codex /root/graph",
-        "model": "GPT-6",
+      "s8": {
+        "surface": "Codex",
+        "model": null,
         "usage": null
       },
-      "s75262fc256bfef": {
-        "surface": "Codex /root/graph",
-        "model": "GPT-6",
+      "s9": {
+        "surface": "Codex",
+        "model": null,
         "usage": null
       },
-      "s7b87f6567a5628": {
-        "surface": "Codex /root/graph",
-        "model": "GPT-6",
+      "s10": {
+        "surface": "Codex",
+        "model": null,
         "usage": null
       },
-      "scef4dadbe3c45e": {
-        "surface": "Codex /root/graph",
-        "model": "GPT-6",
+      "s11": {
+        "surface": "Codex",
+        "model": null,
         "usage": null
       },
-      "s77f55c89a190c4": {
-        "surface": "Codex /root/graph",
-        "model": "GPT-6",
+      "s12": {
+        "surface": "Codex",
+        "model": null,
         "usage": null
       },
-      "s34dbbfa6aaea75": {
-        "surface": "Codex /root/graph",
-        "model": "GPT-6",
+      "s13": {
+        "surface": "Codex",
+        "model": null,
         "usage": null
       },
-      "s7954dbffa43f50": {
-        "surface": "Codex /root/graph",
-        "model": "GPT-6",
+      "s14": {
+        "surface": "Codex",
+        "model": null,
         "usage": null
       }
     },
     "fragment_hashes": {
-      "sd9deb40ca54ff1": "e2f9b9590449ff8189fa1505724557500c56fb50c4c17f936cd971ffc97fde67",
-      "s4e30e69eb33563": "3c0fdf9e6747163c223fbb617e32ea00e2bb679408ccf2c516c7a192f58bbb51",
-      "s36767a30a51864": "d0ac06ed06d9eea89cd30734ffb42c1e7aabf63914a68cb7d3cfb6a53a75dbfb",
-      "sf206d01fa94780": "3aa6536c31f6894cb0e4ece9d82f67ac22a898309ef1c4ef7248a9c61288c8d3",
-      "sb9cb829e4b6f8a": "4ffb905c01b99b0775f6314b920b056ef02dc738b2e2dd2da9859359d43c7960",
-      "s9e7bf58dbc96aa": "cc0a90194806bbf62170a5cd15ff7b91b4b4603dc879816cbdf07227d80b1f7c",
-      "s28098d6a0ceb89": "0fad6839ff04a17454db5fbdab64efce726ee8d924332068db1fa934465c2dc7",
-      "s62505505045942": "7383ed8c64967f67d722223e0bc05eb6294550c9d7dc0e9c92b0645d99d09c24",
-      "s4e1a50b80565d2": "a7f012ace50c837f7a894c7a08e580f78cccb026f3beafad9c78113da689876b",
-      "s75262fc256bfef": "e1ce4c9ab4241fefece9e63e7b843213c8f0b881b98782447fe85e1e4b723fa4",
-      "s7b87f6567a5628": "32a33fc0e6e1c7e20cdabc70b52d5e53f93b25cedba9378dceb97ea6cb4de487",
-      "scef4dadbe3c45e": "c386926e891addc78cc14ca1fea1851ef05abb130a1f29265fc912089f09f7d3",
-      "s77f55c89a190c4": "1c4248e7ab8b6ee08bb38db350581c268ca12eef4e78f12ef0ff6d6948b6d97e",
-      "s34dbbfa6aaea75": "0c2cc6dd1fdbde332733884cd4d657fcd40b1e1eaf5686d6110cca9942daf71d",
-      "s7954dbffa43f50": "02a48be8541830f7782c28b7d61314039df4e33d884d197ada08770a662394b3"
+      "s0": "949c9b785b919ad9247176de6bdaf8020715ead79a6d1c42f2fc87f58482f90c",
+      "s1": "84b25aff5b588a72f82953aa2df907baefd2c81c60abbaff4c1a143832760da9",
+      "s2": "930c5d600c122b7d4b9ed86466e9533584f21ecca64a4e539d821c7f5b4003d9",
+      "s3": "09dc1f12120a1ee86df5153899ddf21dfd433d1459d40809a28641378d7eaa96",
+      "s4": "da68d700b9c14c1c6a933019631eeb27a2fd6ea8649ea2e9249c60c56f5c314b",
+      "s5": "273c09eae65e2841361131c010ec20e8b6e301bf00a4f368269c4d6703f49818",
+      "s6": "3508faaa432f5ba4d453e980fe9dfcf77a144682fcea061022e6b78e15849229",
+      "s7": "9df396df3bea8b16939e42c4e977084506db3d339b8a0a42d0c2e6ce82ac54db",
+      "s8": "b2a2eb0815b5c56c48aa4cda8c963316f1d1103ecdee5b4e93f756338b022562",
+      "s9": "ab90b2a65a39ae68b2e122f91e7851fd75df701edeab45a2785f94ad38173c5a",
+      "s10": "57124833c02919772763780a7015e8d7cfd82ec5571bf9ba3a4963d7cf7ba6cf",
+      "s11": "bc54f4dd8320416309219cd84d6d2235ef8678e897567ae9f8f915c32f6a1ffa",
+      "s12": "febc249308027979a7aca7750ed550074dbce195756cea38ed753e0b43e7d915",
+      "s13": "6bbaa6c02b66c4493d18b651af9b4f7a9b62a2b059bd4d6c2860c2e81384826f",
+      "s14": "a7f1b95860683cf9f880cfeb5d413c52f6e81363b8ba179f66e0694e1d3f0ac4"
     },
-    "plan_sha256": "c63d0b3c37f1b6d007fc2643d6776f9aab6f9dcf93144c7ae699c802a7bb784f",
-    "structural_sha256": "a40d24c37843d168a28ebd3c6205ec13defd4a8dff06ba4067527e71c65929fd",
+    "plan_sha256": "86d4d3d709b7d777730001b8e24bd7ef2d5bf582314bf5a3099b7d565dc95b5a",
+    "structural_sha256": "992563115d2af18a0088955674e90ad593664bd2c9a47aeca2d377e3c95ae88c",
     "usage": null,
     "open_questions": [],
     "coverage_status": "complete for explicitly planned source ranges; model understanding requires source review"
@@ -460,199 +462,220 @@ Input identity: `38903c9fbda079355dc3d427bf4b3c0053c131560ca5dec2bf16b00774ac8d9
   "community_interpretation": {
     "0": {
       "members": [
-        "portfolio_lakhta_center_project_fit_out",
-        "portfolio_lakhta_center_project_stage14_24",
-        "portfolio_lakhta_center_project_stage4",
-        "portfolio_lakhta_center_project_ключевые_задачи_и_решения",
-        "portfolio_lakhta_center_project_лахта_центр",
-        "portfolio_lakhta_center_project_роль",
-        "resume_experience_early_lakhta",
-        "resume_experience_later_lakhta",
+        "resume_experience_достижения",
         "resume_experience_достижения_36",
         "resume_experience_достижения_61",
+        "resume_experience_достижения_81",
+        "resume_experience_ооо_атп_тлп_архитекторы_и_инженеры",
+        "resume_experience_ооо_газстройтех",
         "resume_experience_ооо_ланит_интеграция",
         "resume_experience_ооо_электропроф",
+        "resume_experience_опыт_работы",
+        "resume_experience_полученные_и_развитые_компетенции",
         "resume_experience_полученные_и_развитые_компетенции_44",
-        "resume_experience_полученные_и_развитые_компетенции_68"
+        "resume_experience_полученные_и_развитые_компетенции_68",
+        "resume_experience_полученные_и_развитые_компетенции_88"
       ],
-      "label": "Опыт на этапах «Лахта Центра»",
-      "rationale": "Периоды работы у двух работодателей соотносятся с разными должностями и этапами объекта."
+      "label": "Достижения по работодателям",
+      "rationale": "Структура опыта объединяет четыре организации и повторяющиеся разделы достижений и компетенций."
     },
     "1": {
       "members": [
-        "readme",
-        "readme_контакты",
-        "resume_education",
-        "resume_education_master",
-        "resume_education_retraining",
-        "resume_education_образование",
-        "resume_education_санкт_петербургский_государственный_архитектурно_строительный_университет",
-        "resume_education_санкт_петербургский_политехнический_университет_петра_великого",
-        "resume_summary",
-        "resume_summary_career",
-        "resume_summary_target",
-        "resume_summary_аннотация"
-      ],
-      "label": "Профессиональный профиль и образование",
-      "rationale": "Аннотация описывает карьерный путь и целевые позиции, раздел образования уточняет направления подготовки."
-    },
-    "2": {
-      "members": [
-        "docs_repository",
-        "docs_repository_asset_limits",
-        "docs_repository_compare_stages",
-        "docs_repository_контекст_resume",
-        "portfolio_lakhta_center_project",
-        "resume_experience",
-        "resume_experience_достижения_81",
-        "resume_experience_ооо_газстройтех",
-        "resume_experience_опыт_работы",
-        "resume_experience_полученные_и_развитые_компетенции_88"
-      ],
-      "label": "Источники карьерной хронологии",
-      "rationale": "Карта связывает опыт работы и этапы объекта, а также указывает пределы охвата графа."
-    },
-    "3": {
-      "members": [
-        "portfolio_other_projects_project",
-        "portfolio_other_projects_project_bim",
-        "portfolio_other_projects_project_hap",
-        "portfolio_other_projects_project_headliner",
-        "portfolio_other_projects_project_ice_towers",
-        "portfolio_other_projects_project_rd",
-        "portfolio_other_projects_project_жилой_комплекс_г_кингисепп",
-        "portfolio_other_projects_project_прочие_объекты"
-      ],
-      "label": "Другие инженерные проекты",
-      "rationale": "Карточка связывает три разных объекта с расчётом теплопритоков, рабочей документацией и BIM-моделированием."
-    },
-    "4": {
-      "members": [
         "resume_competencies",
-        "resume_competencies_coordination",
-        "resume_competencies_hvac",
+        "resume_competencies_bim_skills",
+        "resume_competencies_english_level",
+        "resume_competencies_hvac_skills",
+        "resume_competencies_lead_skills",
         "resume_competencies_инженерные",
         "resume_competencies_информационное_моделирование",
         "resume_competencies_общие_компетенции",
         "resume_competencies_управление_и_взаимодействие",
         "resume_competencies_языки"
       ],
-      "label": "Профессиональные компетенции",
-      "rationale": "Различаются проектирование ОВиК, моделирование, управление и владение языками."
+      "label": "Компетенции инженера ОВиК",
+      "rationale": "Объединены проектирование, BIM, координация инженеров и технический английский."
     },
-    "5": {
+    "2": {
       "members": [
-        "agents",
-        "agents_project_context",
-        "agents_project_map",
-        "agents_project_sources",
-        "agents_resume",
-        "agents_shared_skills",
-        "agents_word_evidence"
+        "portfolio_lakhta_center_project",
+        "portfolio_lakhta_center_project_field_solutions",
+        "portfolio_lakhta_center_project_fitout",
+        "portfolio_lakhta_center_project_pto_roles",
+        "portfolio_lakhta_center_project_revit_workflow",
+        "portfolio_lakhta_center_project_volume_check",
+        "portfolio_lakhta_center_project_ключевые_задачи_и_решения",
+        "portfolio_lakhta_center_project_лахта_центр",
+        "portfolio_lakhta_center_project_роль"
       ],
-      "label": "Точка входа в проект",
-      "rationale": "Инструкция задаёт маршрут через карту и проверку исходных материалов и готовых документов."
+      "label": "ПТО на «Лахта Центре»",
+      "rationale": "Роли на трёх этапах раскрываются через выпуск документации, координацию в Revit и проверку объёмов."
     },
-    "6": {
+    "3": {
       "members": [
-        "resume_tools",
-        "resume_tools_bim_cad",
-        "resume_tools_calculation",
-        "resume_tools_data",
-        "resume_tools_данные_и_автоматизация",
-        "resume_tools_инженерные_расчёты",
-        "resume_tools_инструменты"
+        "repository",
+        "repository_career_crosscheck",
+        "repository_export_scope",
+        "repository_software_owners",
+        "repository_контекст_resume",
+        "resume_summary",
+        "resume_summary_career_path",
+        "resume_summary_target_roles",
+        "resume_summary_аннотация"
       ],
-      "label": "Инструменты инженерной работы",
-      "rationale": "Программы сгруппированы по моделированию, расчётам и обработке данных."
+      "label": "Профиль и источники резюме",
+      "rationale": "Карта указывает, где проверять опыт и материалы портфолио, а аннотация задаёт карьерный путь и цели."
     },
-    "7": {
+    "4": {
       "members": [
         "portfolio_3d_printing_shop_project",
-        "portfolio_3d_printing_shop_project_emergency",
-        "portfolio_3d_printing_shop_project_reuse",
+        "portfolio_3d_printing_shop_project_argon_interlock",
+        "portfolio_3d_printing_shop_project_existing_routes",
+        "portfolio_3d_printing_shop_project_smoke_flows",
+        "portfolio_3d_printing_shop_project_vrf_backup",
         "portfolio_3d_printing_shop_project_ключевые_задачи_и_решения",
         "portfolio_3d_printing_shop_project_роль",
         "portfolio_3d_printing_shop_project_цех_промышленной_3d_печати"
       ],
-      "label": "Реконструкция систем цеха 3D-печати",
-      "rationale": "Карточка описывает повторное использование оборудования и проектирование аварийной вентиляции."
+      "label": "ОВиК цеха 3D-печати",
+      "rationale": "Реконструкция объединяет существующие трассы, аварийный воздухообмен, ПДВ и VRF."
     },
-    "8": {
+    "5": {
       "members": [
         "portfolio_crystal_ship_project",
-        "portfolio_crystal_ship_project_b1",
-        "portfolio_crystal_ship_project_b2",
+        "portfolio_crystal_ship_project_b1_lead",
+        "portfolio_crystal_ship_project_b2_ventilation",
+        "portfolio_crystal_ship_project_facade_cfd",
+        "portfolio_crystal_ship_project_shared_airways",
         "portfolio_crystal_ship_project_ключевые_задачи_и_решения",
         "portfolio_crystal_ship_project_роль",
         "portfolio_crystal_ship_project_хрустальный_корабль"
       ],
-      "label": "Проектирование и расчёты «Хрустального корабля»",
-      "rationale": "По корпусам B1 и B2 различаются ответственность за расчёты и работа над системами вентиляции."
+      "label": "Вентиляция «Хрустального корабля»",
+      "rationale": "Карточка различает руководство расчётами B1, обдув фасадов и самостоятельное проектирование систем B2."
     },
-    "9": {
+    "6": {
       "members": [
-        "portfolio_developments_hap_wrapper_project",
-        "portfolio_developments_hap_wrapper_project_gbxml",
-        "portfolio_developments_hap_wrapper_project_hap_wrapper",
-        "portfolio_developments_hap_wrapper_project_runtime",
-        "portfolio_developments_hap_wrapper_project_архитектура_и_технологии",
-        "portfolio_developments_hap_wrapper_project_реализовано"
+        "portfolio_other_projects_project",
+        "portfolio_other_projects_project_headliner",
+        "portfolio_other_projects_project_headliner_docs",
+        "portfolio_other_projects_project_ice_loads",
+        "portfolio_other_projects_project_ice_towers",
+        "portfolio_other_projects_project_kingisepp_bim",
+        "portfolio_other_projects_project_жилой_комплекс_г_кингисепп",
+        "portfolio_other_projects_project_прочие_объекты"
       ],
-      "label": "Подготовка данных в HAP Wrapper",
-      "rationale": "Карточка описывает преобразование табличных данных и разделение компонентов приложения."
+      "label": "ICE Towers, Headliner и Кингисепп",
+      "rationale": "Собраны расчёты теплопритоков, рабочие комплекты по вентиляции и кондиционированию и модели сетей ВК."
     },
-    "10": {
+    "7": {
       "members": [
-        "portfolio_developments_workflowpanel_project",
-        "portfolio_developments_workflowpanel_project_plan",
-        "portfolio_developments_workflowpanel_project_routes",
-        "portfolio_developments_workflowpanel_project_workflowpanel",
-        "portfolio_developments_workflowpanel_project_архитектура_и_технологии",
-        "portfolio_developments_workflowpanel_project_реализовано"
-      ],
-      "label": "Управление обменом в WorkflowPanel",
-      "rationale": "Профили задают направления обмена и порядок подготовки изменений перед импортом."
-    },
-    "11": {
-      "members": [
-        "readme_portfolio_index",
-        "readme_resume_sections",
+        "readme",
+        "readme_relocation",
+        "readme_word_exports",
         "readme_готовые_документы",
+        "readme_контакты",
         "readme_навигация",
         "readme_портфолио",
         "readme_резюме"
       ],
-      "label": "Навигация по материалам",
-      "rationale": "Главная страница разделяет резюме, карточки проектов и готовые документы."
+      "label": "Контакты и готовые документы",
+      "rationale": "Главная страница объединяет сведения о местонахождении, переходы в портфолио и версии Word."
     },
-    "12": {
+    "8": {
+      "members": [
+        "resume_tools",
+        "resume_tools_bim_cad",
+        "resume_tools_bim_tools",
+        "resume_tools_calculation_tools",
+        "resume_tools_data_tools",
+        "resume_tools_данные_и_автоматизация",
+        "resume_tools_инженерные_расчёты",
+        "resume_tools_инструменты"
+      ],
+      "label": "Инженерные программы и автоматизация",
+      "rationale": "Инструменты распределены между BIM, расчётами и обработкой данных."
+    },
+    "9": {
+      "members": [
+        "agents",
+        "agents_graph_check",
+        "agents_project_context",
+        "agents_project_sources",
+        "agents_resume",
+        "agents_shared_skills",
+        "agents_word_source"
+      ],
+      "label": "Проверка источников Resume",
+      "rationale": "Правила требуют проверять актуальность графа и сверять Markdown с готовым Word-документом."
+    },
+    "10": {
       "members": [
         "portfolio_developments_pickyvpn_project",
-        "portfolio_developments_pickyvpn_project_health",
+        "portfolio_developments_pickyvpn_project_connection_probe",
         "portfolio_developments_pickyvpn_project_pickyvpn",
+        "portfolio_developments_pickyvpn_project_split_privileges",
+        "portfolio_developments_pickyvpn_project_vpn_components",
         "portfolio_developments_pickyvpn_project_архитектура_и_технологии",
         "portfolio_developments_pickyvpn_project_реализовано"
       ],
-      "label": "Состояние подключения PickyVPN",
-      "rationale": "Карточка приложения описывает проверку фактической доступности соединения."
+      "label": "Клиент и сервер PickyVPN",
+      "rationale": "Карточка описывает сетевые компоненты, проверку доступности и разделение полномочий."
+    },
+    "11": {
+      "members": [
+        "portfolio_developments_workflowpanel_project",
+        "portfolio_developments_workflowpanel_project_exchange_profiles",
+        "portfolio_developments_workflowpanel_project_git_safety",
+        "portfolio_developments_workflowpanel_project_transfer_modes",
+        "portfolio_developments_workflowpanel_project_workflowpanel",
+        "portfolio_developments_workflowpanel_project_архитектура_и_технологии",
+        "portfolio_developments_workflowpanel_project_реализовано"
+      ],
+      "label": "Обмен файлами в WorkflowPanel",
+      "rationale": "Профили задают направления и режимы переноса, предусмотрено планирование импорта."
+    },
+    "12": {
+      "members": [
+        "portfolio_developments_hap_wrapper_project",
+        "portfolio_developments_hap_wrapper_project_gbxml_walls",
+        "portfolio_developments_hap_wrapper_project_hap_bitness",
+        "portfolio_developments_hap_wrapper_project_hap_wrapper",
+        "portfolio_developments_hap_wrapper_project_архитектура_и_технологии",
+        "portfolio_developments_hap_wrapper_project_реализовано"
+      ],
+      "label": "Подготовка данных в HAP Wrapper",
+      "rationale": "Экспорт gbXML и назначение стен используют раздельные компоненты для запуска и управления интерфейсом."
     },
     "13": {
       "members": [
-        "resume_experience_design",
-        "resume_experience_достижения",
-        "resume_experience_ооо_атп_тлп_архитекторы_и_инженеры",
-        "resume_experience_полученные_и_развитые_компетенции"
+        "resume_education",
+        "resume_education_architecture_training",
+        "resume_education_polytech",
+        "resume_education_образование",
+        "resume_education_санкт_петербургский_государственный_архитектурно_строительный_университет",
+        "resume_education_санкт_петербургский_политехнический_университет_петра_великого"
       ],
-      "label": "Переход к проектированию ОВиК",
-      "rationale": "Раздел опыта связывает переход в проектирование с описанными достижениями и компетенциями."
+      "label": "Образование и переподготовка",
+      "rationale": "Объединены инженерное образование в Политехе и архитектурная переподготовка в СПбГАСУ."
+    },
+    "14": {
+      "members": [
+        "resume_experience",
+        "resume_experience_atp_career",
+        "resume_experience_atp_design",
+        "resume_experience_electroprof_stage",
+        "resume_experience_gazstroitech",
+        "resume_experience_lanit_stage"
+      ],
+      "label": "От ПТО к руководству расчётами",
+      "rationale": "Хронология связывает сдачу объектов, этапы «Лахта Центра» и рост до ведущего проектировщика в АТП ТЛП."
     }
   },
   "structural_omissions_observed_at_D_staging": {
     ".gitignore": {
       "reason": "policy-excluded-or-native-installation"
     },
-    "docs/graph-policy.json": {
+    "graph-policy.json": {
       "reason": "policy-excluded-or-native-installation"
     }
   }
@@ -661,4 +684,4 @@ Input identity: `38903c9fbda079355dc3d427bf4b3c0053c131560ca5dec2bf16b00774ac8d9
 
 HTML needs JavaScript and its pinned CDN; rendering was not verified by data export. This is a staged result. Portable reuse requires the documented profile/dependency checks; publication requires the separate authorized commit step.
 
-<!-- context-generation:6361c62afdfa7375521259d65182ce9e38da91fb397b6347884f0179bf1d80ac -->
+<!-- context-generation:1b647b2b94b9e25a919a56861cb294b521c64e67aa49fc79b76aca0967c89a56 -->
