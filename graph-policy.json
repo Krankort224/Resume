@@ -6,7 +6,7 @@
     "!/README.md",
     "!/resume/*.md",
     "!/portfolio/**/project.md",
-    "!/docs/repository.md",
+    "!/repository.md",
     "export/",
     "**/assets/"
   ],
@@ -16,7 +16,7 @@
     "resume/experience.md"
   ],
   "derived_paths": [
-    "docs/graphify",
+    "graphify",
     "graphify-out"
   ]
 }

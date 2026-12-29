@@ -7,7 +7,7 @@
 
 ## Project context
 
-Start at the Resume root containing `README.md`, `resume/` and `portfolio/`. Follow the [map](docs/repository.md) to the original source. Supply this root, the [project policy](docs/graph-policy.json) and the [graph directory](docs/graphify/) separately to the [shared launcher](https://github.com/Krankort224/Skills/blob/main/nexus/context/tools/graphify_run.py). Verify the graph against current sources before using it.
+Start at the Resume root containing `README.md`, `resume/` and `portfolio/`. Follow the [map](repository.md) to the original source. Supply this root, the [project policy](graph-policy.json) and the [graph directory](graphify/) separately to the [shared launcher](https://github.com/Krankort224/Skills/blob/main/nexus/context/tools/graphify_run.py). Verify the graph against current sources before using it.
 
 ## Project sources
 
